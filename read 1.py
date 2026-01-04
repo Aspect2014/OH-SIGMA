@@ -1,0 +1,7 @@
+file=open("my stuff.txt","r")
+print(file.read())
+file.close()
+file=open("my stuff.txt","r")
+print("Read in parts")
+print(file.read(6.7))
+file.close()
